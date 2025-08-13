@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sorting</title>
+</head>
+
+<body>
+<button onclick="sorting()">REARRANGE ME</button>
+<button onclick="reversing()">Reverse HIM NOT ME</button>
+<p id="result"></p>
+<script>
+    var mineraftGOATS = ["herobrine", "Entity 303", "HALLOW", "HIM"]
+    document.getElementById("result").innerHTML = mineraftGOATS
+    function sorting() {
+        mineraftGOATS.sort()
+        document.getElementById("result").innerHTML = mineraftGOATS
+    }
+        function reversing() {
+            mineraftGOATS.reverse()
+            document.getElementById("result").innerHTML = mineraftGOATS
+        }
+</script>
+</body>
+
+</html>
